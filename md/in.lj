@@ -1,0 +1,104 @@
+# Lennard-Jones argon liquid slab in vacuum: condensation / evaporation coefficient benchmark.
+# Reduced units throughout (sigma, epsilon, m = 1; tau = sigma sqrt(m/epsilon)). For argon
+# sigma = 3.405 A, epsilon/k = 119.8 K, m = 39.948 u, tau = 2.156 ps (Tsuruta, Tanaka, Masuoka 1999).
+#
+# Required -var: T seed steps mode en tag
+#   T      reduced temperature
+#   mode   0 vacuum evaporation (no deposition)
+#          1 condensation: one atom every ${every} steps from the plane zc+depz with normal energy en*T
+#          2 closed box (reflecting walls), equilibrium vapour
+#          3 mirror wall at zc + 8 (no slab): every deposited atom must come back (alpha_c = 0 exactly)
+#   en     normal kinetic energy of the deposited atom in units of kT (mode 1, 3)
+#   tag    output prefix (log, .vap dump)
+# Optional: nx thick rho rc dt damp hw every neq Lzv depz vtop remt rec
+variable nx    index 6          # fcc cells laterally
+variable thick index 14         # fcc cells across the slab (2016 atoms with nx = 6; vacuum evaporation thins the slab)
+variable rho   index 0.84       # lattice density used to build the slab (melts to the liquid density)
+variable rc    index 3.5        # cutoff (Tsuruta 1999: 3.5 sigma)
+variable dt    index 0.004
+variable damp  index 0.25       # Langevin damping time of the core thermostat
+variable hw    index 2.5        # half-width of the thermostatted core
+variable every index 1200       # steps between deposits (4.8 tau = 10.3 ps)
+variable neq   index 25000
+variable Lzv   index 86
+variable depz  index 23         # deposition plane above the slab centre (half-thickness 13-15 sigma at T* 0.85-1.0)
+variable vtop  index 19         # top counting plane (vapour dump) above the slab centre, outside the interfacial tail
+variable remt  index 0          # top removal plane; 0 = depz + 3
+variable rec   index 0          # 1 = fix recenter, 0 = zero total momentum
+variable fulld index 20000      # > 0: dump id z of all atoms every fulld steps (density profile, slab top, mass loss)
+units lj
+boundary p p f
+atom_style atomic
+lattice fcc ${rho}
+variable a equal (4.0/${rho})^(1.0/3.0)
+variable Lz equal ${Lzv}
+variable zc equal ${Lz}/2
+variable Lzl equal ${Lz}/${a}
+variable s0 equal (${zc}/${a})-${thick}/2
+variable s1 equal (${zc}/${a})+${thick}/2
+region box block 0 ${nx} 0 ${nx} 0 ${Lzl} units lattice
+create_box 1 box
+region slab block 0 ${nx} 0 ${nx} ${s0} ${s1} units lattice
+if "${mode} != 3" then "create_atoms 1 region slab"
+variable N0 equal $(count(all))
+mass 1 1.0
+pair_style lj/cut ${rc}
+pair_coeff 1 1 1.0 1.0
+neighbor 0.3 bin
+neigh_modify every 1 delay 0 check yes
+timestep ${dt}
+thermo_modify lost ignore flush yes
+variable Lx equal ${nx}*${a}
+variable ztop equal ${zc}+${vtop}
+variable zevap equal ${zc}+${depz}
+variable zbot equal ${zc}-21
+variable zdep equal ${zc}+${depz}
+if "${remt} > 0" then "variable zremt equal ${remt}" else "variable zremt equal ${depz}+3"
+variable zrem equal 33
+variable rtz equal ${zc}+${zremt}
+variable rbz equal ${zc}-${zrem}
+region rtop block INF INF INF INF ${rtz} INF units box
+region rbot block INF INF INF INF INF ${rbz} units box
+variable c0 equal ${zc}-${hw}
+variable c1 equal ${zc}+${hw}
+region rcore block INF INF INF INF ${c0} ${c1} units box
+region rvt block INF INF INF INF ${ztop} INF units box
+region rvb block INF INF INF INF INF ${zbot} units box
+region rvap union 2 rvt rvb
+fix nve all nve
+if "${mode} == 2" then "fix wz all wall/reflect zlo EDGE zhi EDGE"
+# mode 3: the mirror sits where the liquid surface would be (zc + 15), so the round trip of a deposited atom
+# is 2 (depz - 15) / v_n = 12.3 tau at en = 1 kT, inside the registered 23.2 tau window; run it with every >= 12000
+# so that one atom at a time is in flight (deposited atoms attract each other otherwise)
+variable zmir equal ${zc}+15
+if "${mode} == 3" then "fix wz all wall/reflect zlo ${zmir} zhi EDGE units box"
+if "${mode} != 3 && ${rec} == 1" then "fix rc all recenter NULL NULL 0.5 units fraction"
+if "${mode} != 3 && ${rec} == 0" then "fix mom all momentum 100 linear 1 1 1"
+if "${mode} <= 1" then "fix evt all evaporate 100 1000 rtop 4711" "fix evb all evaporate 100 1000 rbot 4712"
+if "${mode} != 3" then "fix lall all langevin ${T} ${T} 0.1 ${seed}" "velocity all create ${T} ${seed} dist gaussian" "run ${neq}" "unfix lall"
+group gcore dynamic all region rcore every 100
+if "${mode} != 3" then "fix lcore gcore langevin ${T} ${T} ${damp} ${seed}" "run ${neq}"
+reset_timestep 0
+if "${mode} <= 1" then "unfix evt" "unfix evb" "fix evt all evaporate 100 1000 rtop 4711" "fix evb all evaporate 100 1000 rbot 4712"
+if "${mode} == 3" then "fix evt all evaporate 100 1000 rtop 4711" "fix evb all evaporate 100000000 1 rbot 4712"
+print "GEOM Lx ${Lx} Lz ${Lz} zc ${zc} ztop ${ztop} zevap ${zevap} zbot ${zbot} zremt ${zremt} zrem ${zrem} zdep ${zdep} every ${every} mode ${mode} en ${en} T ${T} N0 ${N0} rec ${rec} dt ${dt} mass 1.0 kB 1.0 rc ${rc} tau_ps 2.156 sigma_A 3.405 eps_K 119.8"
+variable vn equal -sqrt(2.0*${en}*${T})
+variable vl equal sqrt(3.0*${T})
+variable ml equal -v_vl
+variable d0 equal ${zdep}
+variable d1 equal ${zdep}+0.6
+variable xl equal ${Lx}-0.05
+region rdep block 0.05 ${xl} 0.05 ${xl} ${d0} ${d1} units box
+compute tc gcore temp
+variable zcm equal xcm(all,z)
+thermo 1000
+if "${mode} <= 1" then "thermo_style custom step c_tc atoms f_evt f_evb v_zcm"
+if "${mode} == 3" then "thermo_style custom step atoms f_evt f_evb"
+if "${mode} == 2" then "thermo_style custom step c_tc atoms pe v_zcm"
+thermo_modify lost ignore flush yes
+group gvap dynamic all region rvap every 50
+dump dv gvap custom 50 ${tag}.vap id x y z vz
+dump_modify dv flush yes
+if "${fulld} > 0" then "dump df all custom ${fulld} ${tag}.full id z" "dump_modify df flush yes"
+if "${mode} == 1 || ${mode} == 3" then "fix dep all deposit 1000000 1 ${every} ${seed} region rdep near 1.0 id next vz ${vn} ${vn} vx ${ml} ${vl} vy ${ml} ${vl} units box"
+run ${steps}

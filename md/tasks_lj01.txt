@@ -1,0 +1,216 @@
+mirror_T851_e1 -var T 0.851 -var seed 10101 -var steps 240000 -var mode 3 -var en 1.0 -var every 12000
+closed_T701_s1 -var T 0.701 -var seed 20001 -var steps 400000 -var mode 2 -var en 1.0
+closed_T701_s2 -var T 0.701 -var seed 20002 -var steps 400000 -var mode 2 -var en 1.0
+evap_T701_s1 -var T 0.701 -var seed 30001 -var steps 360000 -var mode 0 -var en 1.0
+evap_T701_s2 -var T 0.701 -var seed 30002 -var steps 360000 -var mode 0 -var en 1.0
+evap_T701_s3 -var T 0.701 -var seed 30003 -var steps 360000 -var mode 0 -var en 1.0
+dep_T701_e0.25_s1 -var T 0.701 -var seed 40001 -var steps 360000 -var mode 1 -var en 0.25 -var every 1200
+dep_T701_e0.25_s2 -var T 0.701 -var seed 40002 -var steps 360000 -var mode 1 -var en 0.25 -var every 1200
+dep_T701_e0.25_s3 -var T 0.701 -var seed 40003 -var steps 360000 -var mode 1 -var en 0.25 -var every 1200
+dep_T701_e0.5_s1 -var T 0.701 -var seed 40021 -var steps 360000 -var mode 1 -var en 0.5 -var every 1200
+dep_T701_e0.5_s2 -var T 0.701 -var seed 40022 -var steps 360000 -var mode 1 -var en 0.5 -var every 1200
+dep_T701_e0.5_s3 -var T 0.701 -var seed 40023 -var steps 360000 -var mode 1 -var en 0.5 -var every 1200
+dep_T701_e1_s1 -var T 0.701 -var seed 40041 -var steps 360000 -var mode 1 -var en 1.0 -var every 1200
+dep_T701_e1_s2 -var T 0.701 -var seed 40042 -var steps 360000 -var mode 1 -var en 1.0 -var every 1200
+dep_T701_e1_s3 -var T 0.701 -var seed 40043 -var steps 360000 -var mode 1 -var en 1.0 -var every 1200
+dep_T701_e2_s1 -var T 0.701 -var seed 40061 -var steps 360000 -var mode 1 -var en 2.0 -var every 1200
+dep_T701_e2_s2 -var T 0.701 -var seed 40062 -var steps 360000 -var mode 1 -var en 2.0 -var every 1200
+dep_T701_e2_s3 -var T 0.701 -var seed 40063 -var steps 360000 -var mode 1 -var en 2.0 -var every 1200
+dep_T701_e3_s1 -var T 0.701 -var seed 40081 -var steps 360000 -var mode 1 -var en 3.0 -var every 1200
+dep_T701_e3_s2 -var T 0.701 -var seed 40082 -var steps 360000 -var mode 1 -var en 3.0 -var every 1200
+dep_T701_e3_s3 -var T 0.701 -var seed 40083 -var steps 360000 -var mode 1 -var en 3.0 -var every 1200
+closed_T751_s1 -var T 0.751 -var seed 20101 -var steps 400000 -var mode 2 -var en 1.0
+closed_T751_s2 -var T 0.751 -var seed 20102 -var steps 400000 -var mode 2 -var en 1.0
+evap_T751_s1 -var T 0.751 -var seed 30101 -var steps 180000 -var mode 0 -var en 1.0
+evap_T751_s2 -var T 0.751 -var seed 30102 -var steps 180000 -var mode 0 -var en 1.0
+evap_T751_s3 -var T 0.751 -var seed 30103 -var steps 180000 -var mode 0 -var en 1.0
+dep_T751_e0.25_s1 -var T 0.751 -var seed 41001 -var steps 180000 -var mode 1 -var en 0.25 -var every 1200
+dep_T751_e0.25_s2 -var T 0.751 -var seed 41002 -var steps 180000 -var mode 1 -var en 0.25 -var every 1200
+dep_T751_e0.25_s3 -var T 0.751 -var seed 41003 -var steps 180000 -var mode 1 -var en 0.25 -var every 1200
+dep_T751_e0.25_s4 -var T 0.751 -var seed 41004 -var steps 180000 -var mode 1 -var en 0.25 -var every 1200
+dep_T751_e0.25_s5 -var T 0.751 -var seed 41005 -var steps 180000 -var mode 1 -var en 0.25 -var every 1200
+dep_T751_e0.25_s6 -var T 0.751 -var seed 41006 -var steps 180000 -var mode 1 -var en 0.25 -var every 1200
+dep_T751_e0.5_s1 -var T 0.751 -var seed 41021 -var steps 180000 -var mode 1 -var en 0.5 -var every 1200
+dep_T751_e0.5_s2 -var T 0.751 -var seed 41022 -var steps 180000 -var mode 1 -var en 0.5 -var every 1200
+dep_T751_e0.5_s3 -var T 0.751 -var seed 41023 -var steps 180000 -var mode 1 -var en 0.5 -var every 1200
+dep_T751_e0.5_s4 -var T 0.751 -var seed 41024 -var steps 180000 -var mode 1 -var en 0.5 -var every 1200
+dep_T751_e0.5_s5 -var T 0.751 -var seed 41025 -var steps 180000 -var mode 1 -var en 0.5 -var every 1200
+dep_T751_e0.5_s6 -var T 0.751 -var seed 41026 -var steps 180000 -var mode 1 -var en 0.5 -var every 1200
+dep_T751_e1_s1 -var T 0.751 -var seed 41041 -var steps 180000 -var mode 1 -var en 1.0 -var every 1200
+dep_T751_e1_s2 -var T 0.751 -var seed 41042 -var steps 180000 -var mode 1 -var en 1.0 -var every 1200
+dep_T751_e1_s3 -var T 0.751 -var seed 41043 -var steps 180000 -var mode 1 -var en 1.0 -var every 1200
+dep_T751_e1_s4 -var T 0.751 -var seed 41044 -var steps 180000 -var mode 1 -var en 1.0 -var every 1200
+dep_T751_e1_s5 -var T 0.751 -var seed 41045 -var steps 180000 -var mode 1 -var en 1.0 -var every 1200
+dep_T751_e1_s6 -var T 0.751 -var seed 41046 -var steps 180000 -var mode 1 -var en 1.0 -var every 1200
+dep_T751_e2_s1 -var T 0.751 -var seed 41061 -var steps 180000 -var mode 1 -var en 2.0 -var every 1200
+dep_T751_e2_s2 -var T 0.751 -var seed 41062 -var steps 180000 -var mode 1 -var en 2.0 -var every 1200
+dep_T751_e2_s3 -var T 0.751 -var seed 41063 -var steps 180000 -var mode 1 -var en 2.0 -var every 1200
+dep_T751_e2_s4 -var T 0.751 -var seed 41064 -var steps 180000 -var mode 1 -var en 2.0 -var every 1200
+dep_T751_e2_s5 -var T 0.751 -var seed 41065 -var steps 180000 -var mode 1 -var en 2.0 -var every 1200
+dep_T751_e2_s6 -var T 0.751 -var seed 41066 -var steps 180000 -var mode 1 -var en 2.0 -var every 1200
+dep_T751_e3_s1 -var T 0.751 -var seed 41081 -var steps 180000 -var mode 1 -var en 3.0 -var every 1200
+dep_T751_e3_s2 -var T 0.751 -var seed 41082 -var steps 180000 -var mode 1 -var en 3.0 -var every 1200
+dep_T751_e3_s3 -var T 0.751 -var seed 41083 -var steps 180000 -var mode 1 -var en 3.0 -var every 1200
+dep_T751_e3_s4 -var T 0.751 -var seed 41084 -var steps 180000 -var mode 1 -var en 3.0 -var every 1200
+dep_T751_e3_s5 -var T 0.751 -var seed 41085 -var steps 180000 -var mode 1 -var en 3.0 -var every 1200
+dep_T751_e3_s6 -var T 0.751 -var seed 41086 -var steps 180000 -var mode 1 -var en 3.0 -var every 1200
+closed_T851_s1 -var T 0.851 -var seed 20201 -var steps 400000 -var mode 2 -var en 1.0
+closed_T851_s2 -var T 0.851 -var seed 20202 -var steps 400000 -var mode 2 -var en 1.0
+evap_T851_s1 -var T 0.851 -var seed 30201 -var steps 90000 -var mode 0 -var en 1.0
+evap_T851_s2 -var T 0.851 -var seed 30202 -var steps 90000 -var mode 0 -var en 1.0
+evap_T851_s3 -var T 0.851 -var seed 30203 -var steps 90000 -var mode 0 -var en 1.0
+dep_T851_e0.25_s1 -var T 0.851 -var seed 42001 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s2 -var T 0.851 -var seed 42002 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s3 -var T 0.851 -var seed 42003 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s4 -var T 0.851 -var seed 42004 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s5 -var T 0.851 -var seed 42005 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s6 -var T 0.851 -var seed 42006 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s7 -var T 0.851 -var seed 42007 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s8 -var T 0.851 -var seed 42008 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s9 -var T 0.851 -var seed 42009 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s10 -var T 0.851 -var seed 42010 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s11 -var T 0.851 -var seed 42011 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.25_s12 -var T 0.851 -var seed 42012 -var steps 90000 -var mode 1 -var en 0.25 -var every 1200
+dep_T851_e0.5_s1 -var T 0.851 -var seed 42021 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s2 -var T 0.851 -var seed 42022 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s3 -var T 0.851 -var seed 42023 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s4 -var T 0.851 -var seed 42024 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s5 -var T 0.851 -var seed 42025 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s6 -var T 0.851 -var seed 42026 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s7 -var T 0.851 -var seed 42027 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s8 -var T 0.851 -var seed 42028 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s9 -var T 0.851 -var seed 42029 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s10 -var T 0.851 -var seed 42030 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s11 -var T 0.851 -var seed 42031 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e0.5_s12 -var T 0.851 -var seed 42032 -var steps 90000 -var mode 1 -var en 0.5 -var every 1200
+dep_T851_e1_s1 -var T 0.851 -var seed 42041 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s2 -var T 0.851 -var seed 42042 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s3 -var T 0.851 -var seed 42043 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s4 -var T 0.851 -var seed 42044 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s5 -var T 0.851 -var seed 42045 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s6 -var T 0.851 -var seed 42046 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s7 -var T 0.851 -var seed 42047 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s8 -var T 0.851 -var seed 42048 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s9 -var T 0.851 -var seed 42049 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s10 -var T 0.851 -var seed 42050 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s11 -var T 0.851 -var seed 42051 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e1_s12 -var T 0.851 -var seed 42052 -var steps 90000 -var mode 1 -var en 1.0 -var every 1200
+dep_T851_e2_s1 -var T 0.851 -var seed 42061 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s2 -var T 0.851 -var seed 42062 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s3 -var T 0.851 -var seed 42063 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s4 -var T 0.851 -var seed 42064 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s5 -var T 0.851 -var seed 42065 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s6 -var T 0.851 -var seed 42066 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s7 -var T 0.851 -var seed 42067 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s8 -var T 0.851 -var seed 42068 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s9 -var T 0.851 -var seed 42069 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s10 -var T 0.851 -var seed 42070 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s11 -var T 0.851 -var seed 42071 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e2_s12 -var T 0.851 -var seed 42072 -var steps 90000 -var mode 1 -var en 2.0 -var every 1200
+dep_T851_e3_s1 -var T 0.851 -var seed 42081 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s2 -var T 0.851 -var seed 42082 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s3 -var T 0.851 -var seed 42083 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s4 -var T 0.851 -var seed 42084 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s5 -var T 0.851 -var seed 42085 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s6 -var T 0.851 -var seed 42086 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s7 -var T 0.851 -var seed 42087 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s8 -var T 0.851 -var seed 42088 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s9 -var T 0.851 -var seed 42089 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s10 -var T 0.851 -var seed 42090 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s11 -var T 0.851 -var seed 42091 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+dep_T851_e3_s12 -var T 0.851 -var seed 42092 -var steps 90000 -var mode 1 -var en 3.0 -var every 1200
+closed_T1002_s1 -var T 1.002 -var seed 20301 -var steps 400000 -var mode 2 -var en 1.0
+closed_T1002_s2 -var T 1.002 -var seed 20302 -var steps 400000 -var mode 2 -var en 1.0
+evap_T1002_s1 -var T 1.002 -var seed 30301 -var steps 30000 -var mode 0 -var en 1.0
+evap_T1002_s2 -var T 1.002 -var seed 30302 -var steps 30000 -var mode 0 -var en 1.0
+evap_T1002_s3 -var T 1.002 -var seed 30303 -var steps 30000 -var mode 0 -var en 1.0
+dep_T1002_e0.25_s1 -var T 1.002 -var seed 43001 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s2 -var T 1.002 -var seed 43002 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s3 -var T 1.002 -var seed 43003 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s4 -var T 1.002 -var seed 43004 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s5 -var T 1.002 -var seed 43005 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s6 -var T 1.002 -var seed 43006 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s7 -var T 1.002 -var seed 43007 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s8 -var T 1.002 -var seed 43008 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s9 -var T 1.002 -var seed 43009 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s10 -var T 1.002 -var seed 43010 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s11 -var T 1.002 -var seed 43011 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s12 -var T 1.002 -var seed 43012 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s13 -var T 1.002 -var seed 43013 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s14 -var T 1.002 -var seed 43014 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s15 -var T 1.002 -var seed 43015 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s16 -var T 1.002 -var seed 43016 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s17 -var T 1.002 -var seed 43017 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.25_s18 -var T 1.002 -var seed 43018 -var steps 30000 -var mode 1 -var en 0.25 -var every 600
+dep_T1002_e0.5_s1 -var T 1.002 -var seed 43021 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s2 -var T 1.002 -var seed 43022 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s3 -var T 1.002 -var seed 43023 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s4 -var T 1.002 -var seed 43024 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s5 -var T 1.002 -var seed 43025 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s6 -var T 1.002 -var seed 43026 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s7 -var T 1.002 -var seed 43027 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s8 -var T 1.002 -var seed 43028 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s9 -var T 1.002 -var seed 43029 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s10 -var T 1.002 -var seed 43030 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s11 -var T 1.002 -var seed 43031 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s12 -var T 1.002 -var seed 43032 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s13 -var T 1.002 -var seed 43033 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s14 -var T 1.002 -var seed 43034 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s15 -var T 1.002 -var seed 43035 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s16 -var T 1.002 -var seed 43036 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s17 -var T 1.002 -var seed 43037 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e0.5_s18 -var T 1.002 -var seed 43038 -var steps 30000 -var mode 1 -var en 0.5 -var every 600
+dep_T1002_e1_s1 -var T 1.002 -var seed 43041 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s2 -var T 1.002 -var seed 43042 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s3 -var T 1.002 -var seed 43043 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s4 -var T 1.002 -var seed 43044 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s5 -var T 1.002 -var seed 43045 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s6 -var T 1.002 -var seed 43046 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s7 -var T 1.002 -var seed 43047 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s8 -var T 1.002 -var seed 43048 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s9 -var T 1.002 -var seed 43049 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s10 -var T 1.002 -var seed 43050 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s11 -var T 1.002 -var seed 43051 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s12 -var T 1.002 -var seed 43052 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s13 -var T 1.002 -var seed 43053 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s14 -var T 1.002 -var seed 43054 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s15 -var T 1.002 -var seed 43055 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s16 -var T 1.002 -var seed 43056 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s17 -var T 1.002 -var seed 43057 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e1_s18 -var T 1.002 -var seed 43058 -var steps 30000 -var mode 1 -var en 1.0 -var every 600
+dep_T1002_e2_s1 -var T 1.002 -var seed 43061 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s2 -var T 1.002 -var seed 43062 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s3 -var T 1.002 -var seed 43063 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s4 -var T 1.002 -var seed 43064 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s5 -var T 1.002 -var seed 43065 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s6 -var T 1.002 -var seed 43066 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s7 -var T 1.002 -var seed 43067 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s8 -var T 1.002 -var seed 43068 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s9 -var T 1.002 -var seed 43069 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s10 -var T 1.002 -var seed 43070 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s11 -var T 1.002 -var seed 43071 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s12 -var T 1.002 -var seed 43072 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s13 -var T 1.002 -var seed 43073 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s14 -var T 1.002 -var seed 43074 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s15 -var T 1.002 -var seed 43075 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s16 -var T 1.002 -var seed 43076 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s17 -var T 1.002 -var seed 43077 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e2_s18 -var T 1.002 -var seed 43078 -var steps 30000 -var mode 1 -var en 2.0 -var every 600
+dep_T1002_e3_s1 -var T 1.002 -var seed 43081 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s2 -var T 1.002 -var seed 43082 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s3 -var T 1.002 -var seed 43083 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s4 -var T 1.002 -var seed 43084 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s5 -var T 1.002 -var seed 43085 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s6 -var T 1.002 -var seed 43086 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s7 -var T 1.002 -var seed 43087 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s8 -var T 1.002 -var seed 43088 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s9 -var T 1.002 -var seed 43089 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s10 -var T 1.002 -var seed 43090 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s11 -var T 1.002 -var seed 43091 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s12 -var T 1.002 -var seed 43092 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s13 -var T 1.002 -var seed 43093 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s14 -var T 1.002 -var seed 43094 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s15 -var T 1.002 -var seed 43095 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s16 -var T 1.002 -var seed 43096 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s17 -var T 1.002 -var seed 43097 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
+dep_T1002_e3_s18 -var T 1.002 -var seed 43098 -var steps 30000 -var mode 1 -var en 3.0 -var every 600
