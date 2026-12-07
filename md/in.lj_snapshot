@@ -1,0 +1,5 @@
+# Visualisation only (README figure 1): one short condensation run with the unchanged production input,
+# followed by a full dump of positions and velocities. Not part of any batch; no number in results/ comes from it.
+# Takes the same -var arguments as in.lj; run from md/ (see figures/job_figures.sh).
+include in.lj
+write_dump all custom ${tag}.snap id x y z vx vy vz modify sort id

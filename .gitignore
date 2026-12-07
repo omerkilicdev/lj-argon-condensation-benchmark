@@ -4,3 +4,4 @@ md/logs/
 *.log
 __pycache__/
 .pytest_cache/
+*.out

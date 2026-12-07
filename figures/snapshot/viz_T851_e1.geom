@@ -1,0 +1,1 @@
+GEOM Lx 10.0943451944398 Lz 86 zc 43 ztop 62 zevap 66 zbot 22 zremt 26 zrem 33 zdep 66 every 1200 mode 1 en 1.0 T 0.851 N0 2016 rec 0 dt 0.004 mass 1.0 kB 1.0 rc 3.5 tau_ps 2.156 sigma_A 3.405 eps_K 119.8
